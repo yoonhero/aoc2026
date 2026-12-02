@@ -1,0 +1,3 @@
+Enjoy [AOC](https://adventofcode.com/) with wtf-python, haskell, lean, sh, etc...
+
+Learn some stuffs by hand!
